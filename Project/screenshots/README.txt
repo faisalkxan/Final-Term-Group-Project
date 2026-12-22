@@ -1,0 +1,1 @@
+Save screenshots of the running application here for your final report.

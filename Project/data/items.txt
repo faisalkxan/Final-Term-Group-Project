@@ -1,0 +1,6 @@
+1001|Black Leather Wallet|Accessories|Lost|Air University Cafeteria|2026-12-10|Black Leather Wallet with Student Card inside|Lost|1|
+1002|Samsung Galaxy Phone|Electronics|Lost|Air University Library|2026-12-11|black samsung phone with transparent black cover|Lost|3|
+1003|Blue Notebook|Stationary|Lost|Lab-4 (A-Block)|2026-12-11|Blue spiral notebook with student name Shaheer|Lost|1|
+1004|SanDisk USB Drive|Electronics|Found|Air University Library|2026-12-11|Black 32GB Flash drive found near the study table|Available|2|
+1005|Silver Water Bottle|Personal Items|Found|University Sports Area|2026-12-12|Silver stainless steel bottle left near the benches|Available|1|
+1006|Student University Card|Personal|Found|AU Auditorium|2026-12-12|Student University Card Found at Main Auditorium|Available|3|data/videos/item_1006.mp4

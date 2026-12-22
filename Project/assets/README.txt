@@ -1,0 +1,1 @@
+Copy a TrueType font named arial.ttf into fonts/. Add optional item pictures to images/ and UI icons to icons/.

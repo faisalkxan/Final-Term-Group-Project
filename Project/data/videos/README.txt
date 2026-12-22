@@ -1,0 +1,1 @@
+Video evidence for found items is copied into this folder when a report is submitted.\nThe corresponding relative path is stored in data/items.txt.\nSupported formats: MP4, AVI, MOV, MKV. Maximum file size: 250 MB.\nDo not rename or move video files while their item records refer to them.\n
